@@ -1,0 +1,65 @@
+ticker,name,sector,price_kes,pe_ratio,dividend_yield,profit_warning,roe,debt_to_equity,pb_ratio,eps_growth,avg_daily_value_mn,source,data_date
+SCOM,Safaricom PLC,Telecommunication,,11.88,7.0,No,41.97,0.87,6.25,6.26,,stockanalysis.com+manual,2026-12-05
+EQTY,Equity Group Holdings Plc,Banking,,4.04,6.07,No,27.61,0.16,1.02,-4.04,,stockanalysis.com+manual,2026-12-05
+KCB,KCB Group PLC,Banking,,3.59,6.88,No,22.36,0.25,0.77,-2.71,,stockanalysis.com+manual,2026-12-05
+EABL,East African Breweries PLC,Manufacturing,,14.51,4.61,No,39.24,0.71,6.31,23.91,,stockanalysis.com+manual,2026-12-05
+COOP,The Co-operative Bank of Kenya Limited,Banking,,6.05,8.22,No,20.72,0.32,1.19,-2.1,,stockanalysis.com+manual,2026-12-05
+KPC,Kenya Pipeline Company PLC,Energy,,15.63,3.2,No,10.64,0.0,1.52,,,stockanalysis.com+manual,2026-12-05
+ABSA,Absa Bank Kenya PLC,Banking,,7.67,6.81,No,21.57,0.41,1.59,8.03,,stockanalysis.com+manual,2026-12-05
+NCBA,NCBA Group PLC,Banking,,5.73,7.91,No,20.41,0.05,1.12,,,stockanalysis.com+manual,2026-12-05
+IMH,I&M Group PLC,Banking,,6.28,4.75,No,18.11,0.24,1.11,,,stockanalysis.com+manual,2026-12-05
+SCBK,Standard Chartered Bank Kenya Limited,Banking,,9.58,9.4,No,20.27,0.19,1.94,15.98,,stockanalysis.com+manual,2026-12-05
+SBIC,Stanbic Holdings Plc,Banking,,7.77,8.25,No,17.96,0.19,1.35,,,stockanalysis.com+manual,2026-12-05
+KEGN,Kenya Electricity Generating Company PLC,Energy,,6.14,7.78,No,3.6,0.37,0.22,,,stockanalysis.com+manual,2026-12-05
+BKG,BK Group PLC,Other,,5.95,7.21,No,21.61,0.31,1.21,,,stockanalysis.com+manual,2026-12-05
+DTK,Diamond Trust Bank Kenya Limited,Banking,,4.51,4.98,No,11.76,0.05,0.48,19.0,,stockanalysis.com+manual,2026-12-05
+BAT,British American Tobacco Kenya plc,Manufacturing,,9.0,14.57,No,39.07,,3.83,,,stockanalysis.com+manual,2026-12-05
+BRIT,Britam Holdings Plc,Insurance,,7.04,0.0,No,18.78,0.01,1.22,,,stockanalysis.com+manual,2026-12-05
+FMLY,Family Bank Limited,Other,,5.3,0.0,No,24.27,0.4,1.19,,,stockanalysis.com+manual,2026-12-05
+KPLC,The Kenya Power and Lighting Company Plc,Energy,,1.53,7.65,No,20.73,,0.29,,,stockanalysis.com+manual,2026-12-05
+QMRT,Quick Mart PLC,Other,,20.26,0.0,No,134.08,6.98,28.94,,,stockanalysis.com+manual,2026-12-05
+KQ,Kenya Airways Plc,Commercial,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+JUB,Jubilee Holdings Limited,Insurance,,4.53,3.89,No,,,0.49,,,stockanalysis.com+manual,2026-12-05
+TOTL,TotalEnergies Marketing Kenya PLC,Energy,,11.48,7.87,No,7.35,0.07,0.84,,,stockanalysis.com+manual,2026-12-05
+HFCB,HFCB Group Plc,Other,,11.9,0.0,No,10.91,0.1,1.23,,,stockanalysis.com+manual,2026-12-05
+KNRE,Kenya Reinsurance Corporation Limited,Insurance,,5.66,3.71,No,8.4,,0.39,,,stockanalysis.com+manual,2026-12-05
+CGEN,Car & General (Kenya) Plc,Other,,4.76,1.31,No,,0.68,2.05,,,stockanalysis.com+manual,2026-12-05
+BAMB,Bamburi Cement Plc,Construction,,5.46,0.0,No,,,0.65,,,stockanalysis.com+manual,2026-12-05
+CIC,The CIC Insurance Group Plc,Insurance,,11.86,2.68,No,,0.33,1.02,,,stockanalysis.com+manual,2026-12-05
+CTUM,Centum Investment Company Plc,Investment,,8.13,2.52,No,1.84,0.4,0.26,,,stockanalysis.com+manual,2026-12-05
+CARB,Carbacid Investments plc,Manufacturing,,7.89,5.74,No,20.65,0.11,1.54,,,stockanalysis.com+manual,2026-12-05
+PORT,East African Portland Cement PLC,Construction,,5.6,1.27,No,4.75,0.06,0.26,,,stockanalysis.com+manual,2026-12-05
+NSE,Nairobi Securities Exchange Plc,Investment,,10.21,2.18,No,34.8,,3.06,,,stockanalysis.com+manual,2026-12-05
+CRWN,Crown Paints Kenya PLC,Other,,8.64,4.96,No,25.73,0.11,2.08,,,stockanalysis.com+manual,2026-12-05
+KUKZ,Kakuzi Plc,Agricultural,,82.09,3.85,No,1.85,0.0,1.55,,,stockanalysis.com+manual,2026-12-05
+TRFC,Trific Usd I-Reit,Other,,15.54,3.13,No,,,1.33,,,stockanalysis.com+manual,2026-12-05
+WTK,Williamson Tea Kenya Plc,Agricultural,,13.36,9.72,No,5.32,0.0,0.58,,,stockanalysis.com+manual,2026-12-05
+ALP,ALP Industrial Real Estate Investment Trust,Other,,,2.03,No,,,,,,stockanalysis.com+manual,2026-12-05
+UMME,Umeme Limited,Energy,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+SASN,Sasini PLC,Agricultural,,38.1,0.0,No,0.56,,0.25,,,stockanalysis.com+manual,2026-12-05
+KAPC,Kapchorua Tea Kenya Plc,Agricultural,,21.88,9.21,No,8.94,0.02,1.6,,,stockanalysis.com+manual,2026-12-05
+SLAM,Sanlam Allianz Holdings (Kenya) PLC,Insurance,,7.74,0.0,No,18.77,0.29,1.05,,,stockanalysis.com+manual,2026-12-05
+LBTY,Liberty Kenya Holdings Plc,Insurance,,10.9,5.39,No,,0.0,0.5,,,stockanalysis.com+manual,2026-12-05
+TPSE,TPS Eastern Africa Plc,Commercial,,6.6,2.02,No,6.05,,0.4,,,stockanalysis.com+manual,2026-12-05
+SMER,Sameer Africa PLC,Commercial,,14.26,0.0,No,29.9,,3.7,,,stockanalysis.com+manual,2026-12-05
+AMAC,Africa Mega Agricorp Plc,Commercial,,2224.26,0.0,No,6.7,2.15,139.82,,,stockanalysis.com+manual,2026-12-05
+LAPR,Laptrust Imara I-Reit,Other,,,2.72,No,,,,,,stockanalysis.com+manual,2026-12-05
+BOC,BOC Kenya Plc,Manufacturing,,10.94,7.3,No,15.16,0.0,1.57,,,stockanalysis.com+manual,2026-12-05
+UNGA,Unga Group Plc,Manufacturing,,10.38,0.0,No,7.33,0.63,0.69,,,stockanalysis.com+manual,2026-12-05
+NMG,Nation Media Group PLC,Commercial,,,,No,-8.98,0.01,0.35,,,stockanalysis.com+manual,2026-12-05
+NBV,Nairobi Business Ventures PLC,Commercial,,,,No,-0.47,,2.65,,,stockanalysis.com+manual,2026-12-05
+LIMT,Limuru Tea Plc,Agricultural,,,,No,-39.25,,12.11,,,stockanalysis.com+manual,2026-12-05
+TCL,TransCentury PLC,Investment,,2.11,0.0,No,,,,,,stockanalysis.com+manual,2026-12-05
+EGAD,Eaagads Limited,Agricultural,,32.34,0.0,No,2.02,,0.62,,,stockanalysis.com+manual,2026-12-05
+SCAN,WPP Scangroup Plc,Commercial,,,,No,-18.16,0.02,0.2,,,stockanalysis.com+manual,2026-12-05
+LKL,Longhorn Publishers Plc,Commercial,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+SKL,Shri Krishana Overseas PLC,Commercial,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+SGL,The Standard Group PLC,Commercial,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+UCHM,Uchumi Supermarket Plc,Commercial,,52.93,0.0,No,,,,,,stockanalysis.com+manual,2026-12-05
+CABL,East African Cables PLC,Construction,,,,No,-433.23,,1.73,,,stockanalysis.com+manual,2026-12-05
+HAFR,Home Afrika Limited,Commercial,,11.17,0.0,No,,,,,,stockanalysis.com+manual,2026-12-05
+FTGH,FTG Holdings Ltd,Manufacturing,,5.66,0.0,No,4.72,1.39,0.26,,,stockanalysis.com+manual,2026-12-05
+XPRS,Express Kenya PLC,Commercial,,2.28,0.0,No,29.61,0.51,0.51,,,stockanalysis.com+manual,2026-12-05
+OCH,Olympia Capital Holdings Limited,Investment,,155.11,0.0,No,0.61,0.06,0.32,,,stockanalysis.com+manual,2026-12-05
+EVRD,Eveready East Africa PLC,Manufacturing,,,,No,,,,,,stockanalysis.com+manual,2026-12-05
+KURV,Kurwitu Ventures Limited,Investment,,,,No,,,2.14,,,stockanalysis.com+manual,2026-12-05
